@@ -1,33 +1,24 @@
-# Job Application Tracker Chrome Extension
+# Job Application Tracker
 
-Track your job applications automatically to Google Sheets.
-
-## Quick Start
-
-1. **Create placeholder icons** (see Icons section below)
-2. **Load extension in Chrome**:
-   - Go to `chrome://extensions/`
-   - Enable "Developer mode"
-   - Click "Load unpacked"
-   - Select this folder
-3. **Follow setup instructions** in the options page
-
-## Setup Google Cloud & Sheets
-
-See the full setup guide in SETUP.md
+A Chrome extension that automatically tracks your job applications to Google Sheets.
 
 ## Features
 
-- 🎯 Auto-tracking of job applications
+- 🔍 Automatically detects job postings on various job boards
+- 📊 Saves applications to Google Sheets
+- 🔐 Secure Google OAuth authentication
+- ⚙️ Configurable settings
 - 📝 Manual logging option
-- 📊 Google Sheets integration
-- �� Privacy-focused (no external servers)
 
-## Icons
+## Setup
 
-Create three PNG icon files in the `icons/` folder:
-- `icon16.png` (16x16 pixels)
-- `icon48.png` (48x48 pixels)  
-- `icon128.png` (128x128 pixels)
+1. Clone this repository
+2. Load the extension in Chrome (`chrome://extensions/`)
+3. Configure your Google Sheets credentials
+4. Start tracking your applications!
 
-You can use any icon generator or create simple colored squares as placeholders.
+## Technologies
+
+- Chrome Extension Manifest V3
+- Google Sheets API
+- OAuth 2.0
