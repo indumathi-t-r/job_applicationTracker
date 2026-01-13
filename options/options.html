@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Job Tracker Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⚙️ Job Application Tracker Settings</h1>
+    </header>
+    
+    <main>
+      <section class="section">
+        <h2>Google Sheets Configuration</h2>
+        <p class="description">
+          Configure which Google Sheet to use for logging applications.
+        </p>
+        
+        <div class="form-group">
+          <label for="spreadsheetId">Spreadsheet ID <span class="required">*</span></label>
+          <input type="text" id="spreadsheetId" placeholder="1ABC...XYZ">
+          <small>Find this in your Google Sheets URL: https://docs.google.com/spreadsheets/d/<strong>SPREADSHEET_ID</strong>/edit</small>
+        </div>
+        
+        <div class="form-group">
+          <label for="sheetName">Sheet Name</label>
+          <input type="text" id="sheetName" placeholder="Applications">
+          <small>The name of the tab/sheet within your spreadsheet (default: "Applications")</small>
+        </div>
+        
+        <div class="button-group">
+          <button id="saveBtn" class="btn-primary">Save Settings</button>
+          <button id="testBtn" class="btn-secondary">Test Connection</button>
+        </div>
+        
+        <div id="message" class="message"></div>
+      </section>
+      
+      <section class="section">
+        <h2>Setup Instructions</h2>
+        <div class="instructions">
+          <ol>
+            <li>
+              <strong>Create a Google Sheet</strong>
+              <p>Create a new Google Sheet where your applications will be logged.</p>
+            </li>
+            <li>
+              <strong>Get the Spreadsheet ID</strong>
+              <p>Copy the ID from the URL and paste it above.</p>
+            </li>
+            <li>
+              <strong>Set the Sheet Name</strong>
+              <p>Enter the name of the tab (default is "Applications").</p>
+            </li>
+            <li>
+              <strong>Sign In</strong>
+              <p>Use the popup to sign in with Google and grant access to Google Sheets.</p>
+            </li>
+            <li>
+              <strong>Test the Connection</strong>
+              <p>Click "Test Connection" to verify everything is working.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      
+      <section class="section">
+        <h2>Sheet Format</h2>
+        <p class="description">Your sheet will automatically have these columns:</p>
+        <table class="format-table">
+          <thead>
+            <tr>
+              <th>Column</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>A - Applied Date</td>
+              <td>ISO timestamp of when you applied</td>
+            </tr>
+            <tr>
+              <td>B - Job Title</td>
+              <td>The role/position title</td>
+            </tr>
+            <tr>
+              <td>C - Company</td>
+              <td>Company name (auto-detected)</td>
+            </tr>
+            <tr>
+              <td>D - URL</td>
+              <td>Application page URL</td>
+            </tr>
+            <tr>
+              <td>E - Status</td>
+              <td>Application status (default: "Applied")</td>
+            </tr>
+            <tr>
+              <td>F - Notes</td>
+              <td>Optional notes field</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+  
+  <script src="options.js" type="module"></script>
+</body>
+</html>

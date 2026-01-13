@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📋 Job Tracker</h1>
+    </header>
+    
+    <div class="status-section">
+      <div class="status-row">
+        <span id="authStatus" class="status-badge">Checking...</span>
+        <button id="signInOutBtn" class="btn-secondary">Sign In</button>
+      </div>
+      
+      <div class="tracking-toggle">
+        <label class="toggle-label">
+          <input type="checkbox" id="trackingToggle">
+          <span class="toggle-slider"></span>
+          <span class="toggle-text">Auto-Tracking</span>
+        </label>
+      </div>
+    </div>
+    
+    <div class="preview-section">
+      <h3>Current Page</h3>
+      <div class="preview-field">
+        <label>Job Title:</label>
+        <span id="previewTitle">-</span>
+      </div>
+      <div class="preview-field">
+        <label>Company:</label>
+        <span id="previewCompany">-</span>
+      </div>
+      <div class="preview-field">
+        <label>URL:</label>
+        <span id="previewUrl" class="url-text">-</span>
+      </div>
+      <div class="preview-field">
+        <label>Date:</label>
+        <span id="previewDate">-</span>
+      </div>
+    </div>
+    
+    <div class="action-section">
+      <button id="logNowBtn" class="btn-primary">Log This Application</button>
+      <div id="message" class="message"></div>
+    </div>
+    
+    <footer>
+      <a href="#" id="optionsLink">⚙️ Settings</a>
+    </footer>
+  </div>
+  
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

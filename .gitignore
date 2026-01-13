@@ -1,0 +1,24 @@
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Extension package
+*.crx
+*.pem
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Sensitive config (if you add any API keys)
+config.js
+secrets.json
